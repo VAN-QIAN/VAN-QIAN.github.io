@@ -33,6 +33,10 @@ sections:
       title: News
       subtitle: ""
       text: |-
+        **Nov. 2026** — I am looking for a **Summer 2027 research internship** in vision-language models, multimodal RAG, and reliable reasoning. Please [get in touch](mailto:maq5@rpi.edu?subject=Summer%202027%20Research%20Internship) if there is a potential fit!
+
+        **Sept. 2026** — I presented our work on auditing, repairing, and augmenting knowledge-based VQA benchmarks at **ECCV 2026** in Malmö, Sweden. [Photos from the conference and Copenhagen](/gallery/#eccv-2026).
+
         **Aug. 2026** — I am honored to be recognized as a [KDD 2026 Best Reviewer](https://kdd2026.kdd.org/kdd-best-reviewers/) for both the [Research Track](https://kdd2026.kdd.org/kdd-best-reviewers/#research) and the [Datasets & Benchmarks (D&B) Track](https://kdd2026.kdd.org/kdd-best-reviewers/#db).
     design:
       columns: "1"
@@ -46,6 +50,8 @@ sections:
       subtitle: ""
       text: |-
         I study reliable multimodal reasoning, particularly how VLMs ground visual evidence, integrate external and internal knowledge, and decide when the evidence is sufficient to answer.
+
+        My current work focuses on **evidence and decisions in vision-language models**: how visual evidence informs predictions, when models should abstain, and how to evaluate and improve these decisions. I use controlled experiments and mechanistic analysis to understand the gap between recognizing an entity and deciding to answer.
 
         I am interested in how foundation models ground non-textual structure, visual entities, and external knowledge. Before moving toward multimodal RAG and KB-VQA, I worked on graph learning, graph self-supervised learning, graph foundation models, spatio-temporal forecasting, time-series modeling, and urban computing.
     design:
@@ -79,7 +85,7 @@ sections:
       title: Misc
       subtitle: ""
       text: |-
-        Conference notes, travel reflections, and small research-life updates will live here.
+        Outside research, I enjoy photography, cooking, and games. Conference trips are also a chance to explore somewhere new with my camera—recent stops include [Malmö and Copenhagen](/gallery/#eccv-2026) and [San Diego](/gallery/#acl-2026).
     design:
       columns: "1"
       spacing:
@@ -91,13 +97,31 @@ sections:
       title: Gallery
       subtitle: ""
       text: |-
-        Conference photos and research-travel snapshots, organized as visual field notes.
+        A few moments from ECCV 2026 and a visit to Copenhagen, September 2026.
 
-        **Latest:** [ACL 2026 · San Diego →](/gallery/)
+        [ECCV 2026 · Malmö & Copenhagen](/gallery/#eccv-2026) · [ACL 2026 · San Diego](/gallery/#acl-2026)
     design:
       columns: "1"
       spacing:
-        padding: ["3rem", 0, "3rem", 0]
+        padding: ["3rem", 0, "1rem", 0]
+
+  - block: gallery
+    id: gallery-highlights
+    content:
+      items:
+        - src: media/albums/eccv-2026-malmo/conference/02-conference-venue.jpg
+        - src: media/albums/eccv-2026-malmo/malmo/03-oresund-sunset.jpg
+        - src: media/albums/copenhagen-2026/04-nyhavn.jpg
+    design:
+      layout: grid
+      columns: 3
+      gap: md
+      aspect_ratio: landscape
+      caption_position: overlay
+      lightbox: true
+      hover_zoom: true
+      spacing:
+        padding: ["1rem", 0, "3rem", 0]
 
   - block: contact-info
     id: contact
