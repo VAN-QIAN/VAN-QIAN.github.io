@@ -171,6 +171,11 @@ languages:
     percent: 90
     label: Fluent; IELTS 7.0
 awards:
+  - title: LoG 2026 Top Reviewer
+    awarder: Learning on Graphs Conference
+    date: "2026-11-01"
+    url: https://logconference.org/awards/#top-reviewers
+    icon: hero/trophy
   - title: KDD 2026 Best Reviewer — Research Track
     awarder: ACM SIGKDD
     date: "2026-08-01"

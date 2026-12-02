@@ -33,6 +33,8 @@ sections:
       title: News
       subtitle: ""
       text: |-
+        **Nov. 2026** — I was recognized as a [Top Reviewer at the Learning on Graphs Conference (LoG) 2026](https://logconference.org/awards/#top-reviewers).
+
         **Nov. 2026** — I am looking for a **Summer 2027 research internship** in vision-language models, multimodal RAG, and reliable reasoning. Please [get in touch](mailto:maq5@rpi.edu?subject=Summer%202027%20Research%20Internship) if there is a potential fit!
 
         **Sept. 2026** — I presented our work on auditing, repairing, and augmenting knowledge-based VQA benchmarks at **ECCV 2026** in Malmö, Sweden. [Photos from the conference and Copenhagen](/gallery/#eccv-2026).
